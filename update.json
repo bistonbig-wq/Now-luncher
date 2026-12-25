@@ -1,8 +1,8 @@
 {
-  "versionCode": 2026122519,
-  "versionName": "1.0.31",
+  "versionCode": 2026122520,
+  "versionName": "1.0.32",
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "Notifications from locked apps can be hidden until you open Private in the calculator.",
-  "sha256": "4448c1fb863c4c5a94c096ea98ddca504fa0dd2afc0071c81390ab0627542d0f",
+  "notes": "Muse shortcut added in Private.",
+  "sha256": "4aa25810d22dd303edcd5f1fc256c9faf81b158f2714dd6111aff9ad4b70dc12",
   "size": 86529
 }
