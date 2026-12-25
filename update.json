@@ -1,6 +1,6 @@
 {
-  "versionCode": 2026122408,
-  "versionName": "1.0.8",
+  "versionCode": 2026122409,
+  "versionName": "1.0.9",
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "Updates now install in a way that keeps Now Launcher Lock turned on."
+  "notes": "New Settings button on the home screen with background themes, icon size, and more. The old Private toggles were removed."
 }
