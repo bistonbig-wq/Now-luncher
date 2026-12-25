@@ -1,6 +1,6 @@
 {
-  "versionCode": 2026122501,
-  "versionName": "1.0.13",
+  "versionCode": 2026122502,
+  "versionName": "1.0.14",
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "Closing a locked app with X now returns you to where you were before."
+  "notes": "Fixed: closing a locked app could sometimes leave it open instead of returning you back."
 }
