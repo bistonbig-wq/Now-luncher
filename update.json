@@ -1,6 +1,6 @@
 {
-  "versionCode": 2026122507,
-  "versionName": "1.0.19",
+  "versionCode": 2026122508,
+  "versionName": "1.0.20",
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "The Search for new updates button moved into Settings."
+  "notes": "Wi-Fi and Bluetooth moved into Settings under Connections."
 }
