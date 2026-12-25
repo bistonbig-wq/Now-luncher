@@ -1,8 +1,8 @@
 {
-  "versionCode": 2026122520,
-  "versionName": "1.0.32",
+  "versionCode": 2026122521,
+  "versionName": "1.0.33",
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "Muse shortcut added in Private.",
-  "sha256": "4aa25810d22dd303edcd5f1fc256c9faf81b158f2714dd6111aff9ad4b70dc12",
-  "size": 86529
+  "sha256": "2450c85709d57b2efa1b54d999d40d7fde026ba79b93fe50a2fba42d9e623197",
+  "size": 86529,
+  "notes": "Fixed: ✕ on the lock screen now returns to the previous app more reliably."
 }
