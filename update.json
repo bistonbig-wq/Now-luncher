@@ -1,6 +1,6 @@
 {
-  "versionCode": 2026122508,
-  "versionName": "1.0.20",
+  "versionCode": 2026122509,
+  "versionName": "1.0.21",
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "Wi-Fi and Bluetooth moved into Settings under Connections."
+  "notes": "New: Zmanim on the home screen, with visible sunrise and sunset for your location."
 }
