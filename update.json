@@ -1,8 +1,8 @@
 {
-  "versionCode": 2026122513,
-  "versionName": "1.0.25",
+  "versionCode": 2026122514,
+  "versionName": "1.0.26",
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "sha256": "3c8e0238d9931de4fd0623f6c494b726fb01e07363773136fac995db997faa31",
-  "size": 74241,
-  "notes": "Candle lighting now shows the standard time."
+  "sha256": "fbd1af040547bb59009745068f43713c2029e67136231445f0f1e26a94771252",
+  "size": 74217,
+  "notes": "Zmanim is now an app icon in the app grid."
 }
