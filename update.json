@@ -1,8 +1,8 @@
 {
-  "versionCode": 2026122518,
-  "versionName": "1.0.30",
+  "versionCode": 2026122519,
+  "versionName": "1.0.31",
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "Long-press an app icon to drag it to a new place.",
-  "sha256": "5642ba9550cf23a6f48d507f4966c3d739c27727fe91fede4677b8eb968f7e33",
-  "size": 78313
+  "notes": "Notifications from locked apps can be hidden until you open Private in the calculator.",
+  "sha256": "4448c1fb863c4c5a94c096ea98ddca504fa0dd2afc0071c81390ab0627542d0f",
+  "size": 86529
 }
