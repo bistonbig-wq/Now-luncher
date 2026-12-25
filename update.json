@@ -1,6 +1,6 @@
 {
-  "versionCode": 2026122411,
-  "versionName": "1.0.11",
+  "versionCode": 2026122412,
+  "versionName": "1.0.12",
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "Closing the lock screen with X is now instant, with no flash."
+  "notes": "Closing a locked app with X now also removes it from Recents."
 }
