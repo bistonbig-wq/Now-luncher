@@ -1,8 +1,8 @@
 {
-  "versionCode": 2026122515,
-  "versionName": "1.0.27",
+  "versionCode": 2026122516,
+  "versionName": "1.0.28",
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "sha256": "9a90f7d0821bd5334543c438987c76e8e70d4120d920e376ca8a3a4e8d8599e6",
+  "sha256": "9f5222feacffbbf98a1fa7305476d52119dc63eadd7038e2bb6d63a926a3cb89",
   "size": 74217,
-  "notes": "Fixed: the lock screen \u2715 could stop responding during updates."
+  "notes": "Fixed: the lock screen ✕ could stop responding during updates. Zmanim now follows the Skver method only."
 }
