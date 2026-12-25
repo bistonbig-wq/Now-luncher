@@ -1,8 +1,8 @@
 {
-  "versionCode": 2026122517,
-  "versionName": "1.0.29",
+  "versionCode": 2026122518,
+  "versionName": "1.0.30",
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "sha256": "d8c0ef8effa99325a2f3414da45ca78d0f185d977d91a775ccaf4bd61dfadb73",
-  "size": 78337,
-  "notes": "Hebrew date and weekly parsha on the home screen, and an auto-rotate setting in Display."
+  "notes": "Long-press an app icon to drag it to a new place.",
+  "sha256": "5642ba9550cf23a6f48d507f4966c3d739c27727fe91fede4677b8eb968f7e33",
+  "size": 78313
 }
