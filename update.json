@@ -1,6 +1,6 @@
 {
-  "versionCode": 2026122505,
-  "versionName": "1.0.17",
+  "versionCode": 2026122506,
+  "versionName": "1.0.18",
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "Fixed: the lock screen could flicker when opening a locked app from Recents."
+  "notes": "Settings is now organized into categories like Display, Home screen, and Sound & vibration, with new wallpapers."
 }
