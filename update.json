@@ -1,6 +1,6 @@
 {
-  "versionCode": 2026122504,
-  "versionName": "1.0.16",
+  "versionCode": 2026122505,
+  "versionName": "1.0.17",
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "Fixed: a locked app could stay unlocked after leaving it."
+  "notes": "Fixed: the lock screen could flicker when opening a locked app from Recents."
 }
