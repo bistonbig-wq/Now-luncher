@@ -1,6 +1,6 @@
 {
-  "versionCode": 2026122410,
-  "versionName": "1.0.10",
+  "versionCode": 2026122411,
+  "versionName": "1.0.11",
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "The Private page in the calculator is now prettier, with an Open button for every app."
+  "notes": "Closing the lock screen with X is now instant, with no flash."
 }
