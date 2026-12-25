@@ -1,8 +1,8 @@
 {
-  "versionCode": 2026122514,
-  "versionName": "1.0.26",
+  "versionCode": 2026122515,
+  "versionName": "1.0.27",
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "sha256": "fbd1af040547bb59009745068f43713c2029e67136231445f0f1e26a94771252",
+  "sha256": "9a90f7d0821bd5334543c438987c76e8e70d4120d920e376ca8a3a4e8d8599e6",
   "size": 74217,
-  "notes": "Zmanim is now an app icon in the app grid."
+  "notes": "Fixed: the lock screen \u2715 could stop responding during updates."
 }
