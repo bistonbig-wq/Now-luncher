@@ -1,6 +1,6 @@
 {
-  "versionCode": 2026122402,
-  "versionName": "1.0.2",
+  "versionCode": 2026122403,
+  "versionName": "1.0.3",
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "Bluetooth פארן איז פארראכטן און דער לאנטשער זעהט אויס שיין ניי. / Bluetooth pairing fixed and a beautiful new design."
+  "notes": "Bluetooth קען זיך איצט עפענען אפילו ווען סעטינגס איז געבלאקט. / Bluetooth can now open even though Settings stays blocked."
 }
