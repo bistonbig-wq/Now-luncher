@@ -1,6 +1,8 @@
 {
-  "versionCode": 2026122509,
-  "versionName": "1.0.21",
+  "versionCode": 2026122510,
+  "versionName": "1.0.22",
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "New: Zmanim on the home screen, with visible sunrise and sunset for your location."
+  "sha256": "c5bc8ad814483c7e5e7dc8e66d155c9a567d4fe18b8bf96478687fb680798b2a",
+  "size": 70145,
+  "notes": "Fixed an install problem and added download verification. Includes Zmanim."
 }
