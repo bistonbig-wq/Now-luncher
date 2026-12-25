@@ -1,6 +1,6 @@
 {
-  "versionCode": 2026122406,
-  "versionName": "1.0.6",
+  "versionCode": 2026122407,
+  "versionName": "1.0.7",
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "The lock service is more stable across updates, and the home screen now reminds you if it is off."
+  "notes": "Wi-Fi settings now open even though Settings is locked, just like Bluetooth."
 }
