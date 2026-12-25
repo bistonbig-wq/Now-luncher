@@ -1,8 +1,8 @@
 {
-  "versionCode": 2026122510,
-  "versionName": "1.0.22",
+  "versionCode": 2026122511,
+  "versionName": "1.0.23",
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "sha256": "c5bc8ad814483c7e5e7dc8e66d155c9a567d4fe18b8bf96478687fb680798b2a",
-  "size": 70145,
-  "notes": "Fixed an install problem and added download verification. Includes Zmanim."
+  "sha256": "cdcc005230142b38152abf858bcbdcba23fa564260ac0a380d2bb5b004f80b21",
+  "size": 74241,
+  "notes": "Zmanim can now be shown in Yiddish, and Nitra (Mount Kisco) was added to the places."
 }
