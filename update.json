@@ -1,6 +1,6 @@
 {
-  "versionCode": 2026122506,
-  "versionName": "1.0.18",
+  "versionCode": 2026122507,
+  "versionName": "1.0.19",
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "Settings is now organized into categories like Display, Home screen, and Sound & vibration, with new wallpapers."
+  "notes": "The Search for new updates button moved into Settings."
 }
