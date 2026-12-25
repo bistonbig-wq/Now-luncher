@@ -1,8 +1,8 @@
 {
-  "versionCode": 2026122516,
-  "versionName": "1.0.28",
+  "versionCode": 2026122517,
+  "versionName": "1.0.29",
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "sha256": "9f5222feacffbbf98a1fa7305476d52119dc63eadd7038e2bb6d63a926a3cb89",
-  "size": 74217,
-  "notes": "Fixed: the lock screen ✕ could stop responding during updates. Zmanim now follows the Skver method only."
+  "sha256": "d8c0ef8effa99325a2f3414da45ca78d0f185d977d91a775ccaf4bd61dfadb73",
+  "size": 78337,
+  "notes": "Hebrew date and weekly parsha on the home screen, and an auto-rotate setting in Display."
 }
