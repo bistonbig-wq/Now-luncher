@@ -1,6 +1,6 @@
 {
-  "versionCode": 2026122407,
-  "versionName": "1.0.7",
+  "versionCode": 2026122408,
+  "versionName": "1.0.8",
   "apkUrl": "https://raw.githubusercontent.com/bistonbig-wq/Now-luncher/main/NowLauncher.apk.b64",
-  "notes": "Wi-Fi settings now open even though Settings is locked, just like Bluetooth."
+  "notes": "Updates now install in a way that keeps Now Launcher Lock turned on."
 }
